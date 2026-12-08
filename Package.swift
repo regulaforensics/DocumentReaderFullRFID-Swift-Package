@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "FullRFID",
-            targets: ["FullRFID"]),
+            targets: ["FullRFIDStage"]),
     ],
     targets: [
         .binaryTarget(
-            name: "FullRFID",
-            url: "https://pods.regulaforensics.com/FullRFID/9.11.22074/DocumentReaderCore_fullrfid_9.11.22074.zip",
-            checksum: "6a84c7ffcd83a438f09e841840cd2a7fc9b57cde229949c3610e823e108e9df8"),
+            name: "FullRFIDStage",
+            url: "https://pods.regulaforensics.com/Stage/FullRFIDStage/9.11.22093/DocumentReaderCoreStage_fullrfid_9.11.22093.zip",
+            checksum: "e5ff2e03d30f9361bcda8ac383751fdb207af0f164fc2facd9649ef151df3342"),
     ]
 )
